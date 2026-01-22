@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diego Sánchez León | Diseñador Gráfico & UI/UX Designer</title>
+    <meta name="description"
+        content="Portafolio profesional de Diego Sánchez León, Diseñador Gráfico Senior, UI/UX Designer y Motion Designer. Especialista en branding, interfaces y contenido con IA.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Diego Sánchez León | Portafolio Profesional">
+    <meta property="og:description"
+        content="Diseño Gráfico, UI/UX y Motion Design. Soluciones visuales de alto impacto.">
+    <meta property="og:image" content="assets/img/project-01.jpg">
+    <meta property="og:type" content="website">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Outfit:wght@400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="theme-a" data-lang="es">
+    <!-- Navigation / Toolbar -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">DSL<span>.</span></div>
+            <nav class="nav-links">
+                <a href="#about" data-i18n="nav-about">Sobre Mí</a>
+                <a href="#services" data-i18n="nav-services">Servicios</a>
+                <a href="#portfolio" data-i18n="nav-portfolio">Portafolio</a>
+                <a href="#contact" data-i18n="nav-contact">Contacto</a>
+            </nav>
+            <div class="controls">
+                <select id="lang-selector" class="select-ui" aria-label="Cambiar Idioma">
+                    <option value="es" selected>ES</option>
+                    <option value="en">EN</option>
+                </select>
+                <div class="theme-switcher">
+                    <button class="theme-btn active" data-theme="a" title="Corporate">A</button>
+                    <button class="theme-btn" data-theme="b" title="Creative Dark">B</button>
+                    <button class="theme-btn" data-theme="c" title="Minimal">C</button>
+                </div>
+            </div>
+            <button class="menu-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero container">
+        <div class="hero-content">
+            <h1 class="hero-title" data-i18n="hero-title">Diego Sánchez León</h1>
+            <p class="hero-subtitle" data-i18n="hero-subtitle">Diseñador Gráfico & UI/UX Designer | Branding • Social
+                Media • Motion (AI)</p>
+            <div class="hero-actions">
+                <a href="#portfolio" class="btn btn-primary" data-i18n="hero-cta-1">Ver Portafolio</a>
+                <a href="#contact" class="btn btn-outline" data-i18n="hero-cta-2">Contactar</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="profile-frame">
+                <img src="profile.jpg" alt="Diego Sánchez León" id="profile-img" class="profile-img">
+                <img src="avatar.png" alt="Avatar" id="avatar-img" class="avatar-img hidden">
+                <div class="deco-circle"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about-title">Sobre Mí</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p data-i18n="about-p1">Diseñador multidisciplinario con más de 8 años de experiencia creando
+                        identidades visuales potentes y experiencias digitales centradas en el usuario. Mi enfoque
+                        combina la estética clásica del diseño gráfico con las últimas innovaciones en IA y Motion
+                        Design.</p>
+                    <p data-i18n="about-p2">Ayudo a marcas y empresas a destacar en un entorno saturado, utilizando un
+                        proceso estratégico que va desde el concepto hasta la ejecución final. Actualmente exploro las
+                        fronteras del diseño generativo para optimizar flujos creativos.</p>
+                    <div class="summary-box">
+                        <strong data-i18n="summary-title">Resumen Profesional:</strong>
+                        <p data-i18n="summary-content">Experto en Branding, UI/UX, Motion Design y desarrollo Frontend.
+                            Historial comprobado entregando soluciones visuales que aumentan el engagement y la
+                            conversión.</p>
+                    </div>
+                    <div class="about-btns">
+                        <a href="CV.pdf" class="btn btn-sm" download data-i18n="btn-download">Descargar CV</a>
+                        <button id="copy-ats" class="btn btn-sm btn-ghost" data-i18n="btn-copy">Copiar ATS
+                            Resume</button>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3>+150</h3>
+                        <p data-i18n="stat-1">Proyectos</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>+8</h3>
+                        <p data-i18n="stat-2">Años Experiencia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section bg-alt">
+        <div class="container">
+            <h2 class="section-title" data-i18n="skills-title">Skills & Keywords</h2>
+            <div class="skills-wrapper">
+                <div class="skill-group">
+                    <h3 data-i18n="skill-cat-1">Design & Branding</h3>
+                    <div class="tag-cloud">
+                        <span>Branding</span> <span>Logo Design</span> <span>Visual Identity</span>
+                        <span>Editorial</span> <span>Packaging</span> <span>Typography</span> <span>Print Media</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3 data-i18n="skill-cat-2">Digital & UI/UX</h3>
+                    <div class="tag-cloud">
+                        <span>UI Design</span> <span>UX Research</span> <span>Figma</span> <span>Adobe XD</span>
+                        <span>Wireframing</span> <span>Prototyping</span> <span>Design Systems</span> <span>Social Media
+                            Design</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3 data-i18n="skill-cat-3">Motion & Tech</h3>
+                    <div class="tag-cloud">
+                        <span>After Effects</span> <span>Motion Graphics</span> <span>AI Image Generation</span>
+                        <span>Midjourney</span> <span>Stable Diffusion</span> <span>HTML5/CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="services-title">Mis Servicios</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">✦</div>
+                    <h3 data-i18n="service-1-title">Branding & Identidad</h3>
+                    <p data-i18n="service-1-desc">Creación de logos, sistemas visuales y manuales de marca que
+                        transmitan la esencia de tu negocio.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">◈</div>
+                    <h3 data-i18n="service-2-title">Diseño para RRSS</h3>
+                    <p data-i18n="service-2-desc">Contenido estratégico (posts, historias, anuncios) optimizado para
+                        generar engagement y comunidad.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">▣</div>
+                    <h3 data-i18n="service-3-title">UI/UX Design</h3>
+                    <p data-i18n="service-3-desc">Interfaces intuitivas y atractivas para apps y webs, desde el
+                        prototipo hasta el handover.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">▤</div>
+                    <h3 data-i18n="service-4-title">Editorial & Impresión</h3>
+                    <p data-i18n="service-4-desc">Diseño de catálogos, flyers, packaging y materiales físicos con
+                        acabados profesionales.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">▷</div>
+                    <h3 data-i18n="service-5-title">Motion & IA</h3>
+                    <p data-i18n="service-5-desc">Animación de logos, reel creation y uso de IA para generar assets
+                        visuales únicos y escalables.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section bg-alt">
+        <div class="container">
+            <h2 class="section-title" data-i18n="portfolio-title">Portafolio</h2>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all" data-i18n="filter-all">Todos</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+                <button class="filter-btn" data-filter="uiux">UI/UX</button>
+                <button class="filter-btn" data-filter="social">Social Media</button>
+                <button class="filter-btn" data-filter="motion">Motion/AI</button>
+            </div>
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-item" data-category="branding">
+                    <img src="project-01.jpg" alt="Project 01">
+                    <div class="item-overlay">
+                        <h3>Terra Esthétique</h3>
+                        <p data-i18n="proj-1-desc">Identidad Visual Integral</p>
+                        <button class="btn btn-sm btn-light">Ver Más</button>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="portfolio-item" data-category="uiux">
+                    <img src="project-02.jpg" alt="Project 02">
+                    <div class="item-overlay">
+                        <h3>FinTech App</h3>
+                        <p data-i18n="proj-2-desc">Diseño de interfaz bancaria</p>
+                        <button class="btn btn-sm btn-light">Ver Más</button>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="portfolio-item" data-category="motion">
+                    <img src="project-03.jpg" alt="Project 03">
+                    <div class="item-overlay">
+                        <h3>CyberCore Motion</h3>
+                        <p data-i18n="proj-3-desc">Animación 3D + IA Gen</p>
+                        <button class="btn btn-sm btn-light">Ver Más</button>
+                    </div>
+                </div>
+                <!-- Project 4 (Placeholder) -->
+                <div class="portfolio-item" data-category="branding">
+                    <img src="project-04.jpg" alt="Project 04">
+                    <div class="item-overlay">
+                        <h3>Lumina Logo</h3>
+                        <p data-i18n="proj-4-desc">Branding Corporativo</p>
+                        <button class="btn btn-sm btn-light">Ver Más</button>
+                    </div>
+                </div>
+                <!-- Project 5 (Placeholder) -->
+                <div class="portfolio-item" data-category="social">
+                    <img src="project-05.jpg" alt="Project 05">
+                    <div class="item-overlay">
+                        <h3>SportFlow Campaign</h3>
+                        <p data-i18n="proj-5-desc">Campaña Instagram/TikTok</p>
+                        <button class="btn btn-sm btn-light">Ver Más</button>
+                    </div>
+                </div>
+                <!-- Project 6 (Placeholder) -->
+                <div class="portfolio-item" data-category="uiux">
+                    <img src="project-06.jpg" alt="Project 06">
+                    <div class="item-overlay">
+                        <h3>EcoShop Web</h3>
+                        <p data-i18n="proj-6-desc">E-commerce UI/UX Research</p>
+                        <button class="btn btn-sm btn-light">Ver Más</button>
+                    </div>
+                </div>
+                <!-- Project 7 (Placeholder) -->
+                <div class="portfolio-item" data-category="uiux">
+                    <img src="project-07.jpg" alt="Project 07">
+                    <div class="item-overlay">
+                        <h3>HealthTrack Dashboard</h3>
+                        <p data-i18n="proj-7-desc">Panel de usuario UI</p>
+                        <button class="btn btn-sm btn-light">Ver Más</button>
+                    </div>
+                </div>
+                <!-- Project 8 (Placeholder) -->
+                <div class="portfolio-item" data-category="motion">
+                    <img src="project-08.jpg" alt="Project 08">
+                    <div class="item-overlay">
+                        <h3>Logo Reveal AI</h3>
+                        <p data-i18n="proj-8-desc">Contenido Generativo</p>
+                        <button class="btn btn-sm btn-light">Ver Más</button>
+                    </div>
+                </div>
+                <!-- Project 9 (Placeholder) -->
+                <div class="portfolio-item" data-category="social">
+                    <img src="project-09.jpg" alt="Project 09">
+                    <div class="item-overlay">
+                        <h3>Event Hub Pack</h3>
+                        <p data-i18n="proj-9-desc">Plantillas Editables RRSS</p>
+                        <button class="btn btn-sm btn-light">Ver Más</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="exp-title">Experiencia</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2022 - Presente</div>
+                    <div class="timeline-content">
+                        <h3 data-i18n="exp-1-title">Senior Creative Designer</h3>
+                        <h4 class="company">Studio Nova / Remote</h4>
+                        <ul class="exp-bullets">
+                            <li data-i18n="exp-1-b1">Liderazgo creativo en campañas regionales para clientes Fortune
+                                500.</li>
+                            <li data-i18n="exp-1-b2">Implementación de flujos con IA para reducir tiempos de producción
+                                en un 40%.</li>
+                            <li data-i18n="exp-1-b3">Desarrollo de prototipos UI de alta fidelidad para apps móviles.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2019 - 2022</div>
+                    <div class="timeline-content">
+                        <h3 data-i18n="exp-2-title">Graphic & UI Designer</h3>
+                        <h4 class="company">BrandMasters Agency</h4>
+                        <ul class="exp-bullets">
+                            <li data-i18n="exp-2-b1">Creación de más de 30 identidades visuales desde cero para startups
+                                locales.</li>
+                            <li data-i18n="exp-2-b2">Gestión de RRSS y crecimiento orgánico de comunidades en un 25%.
+                            </li>
+                            <li data-i18n="exp-2-b3">Diseño editorial para revistas digitales e impresas.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2016 - 2019</div>
+                    <div class="timeline-content">
+                        <h3 data-i18n="exp-3-title">Freelance Designer</h3>
+                        <h4 class="company">Independiente</h4>
+                        <ul class="exp-bullets">
+                            <li data-i18n="exp-3-b1">Especialización en diseño de logotipos y materiales promocionales.
+                            </li>
+                            <li data-i18n="exp-3-b2">Colaboración con pequeñas empresas en la digitalización de sus
+                                marcas.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing section bg-alt">
+        <div class="container">
+            <h2 class="section-title" data-i18n="pricing-title">Planes & Servicios</h2>
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <h3>Starter</h3>
+                    <div class="price">Desde $300</div>
+                    <ul class="price-list">
+                        <li data-i18n="price-1-1">Logo + Guía de Color</li>
+                        <li data-i18n="price-1-2">5 Posts para RRSS</li>
+                        <li data-i18n="price-1-3">Soporte por 1 semana</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline btn-full" data-i18n="price-cta">Cotizar</a>
+                </div>
+                <div class="price-card featured">
+                    <div class="badge">Popular</div>
+                    <h3>Pro</h3>
+                    <div class="price">Desde $800</div>
+                    <ul class="price-list">
+                        <li data-i18n="price-2-1">Branding Completo</li>
+                        <li data-i18n="price-2-2">Manual de Marca</li>
+                        <li data-i18n="price-2-3">Estrategia RRSS (15 posts)</li>
+                        <li data-i18n="price-2-4">Landing Page UI Design</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary btn-full" data-i18n="price-cta">Cotizar</a>
+                </div>
+                <div class="price-card">
+                    <h3>Premium</h3>
+                    <div class="price">Desde $1500</div>
+                    <ul class="price-list">
+                        <li data-i18n="price-3-1">Todo lo anterior</li>
+                        <li data-i18n="price-3-2">Motion Design / Video</li>
+                        <li data-i18n="price-3-3">Web/App UX Research</li>
+                        <li data-i18n="price-3-4">Soporte Prioritario</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline btn-full" data-i18n="price-cta">Cotizar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="contact-title">¿Listo para empezar?</h2>
+            <div class="contact-grid">
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name" data-i18n="form-name">Nombre</label>
+                        <input type="text" id="name" name="name" required placeholder="Tu nombre...">
+                    </div>
+                    <div class="form-group">
+                        <label for="email" data-i18n="form-email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message" data-i18n="form-msg">Mensaje</label>
+                        <textarea id="message" name="message" required
+                            placeholder="Hablemos de tu proyecto..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" data-i18n="form-submit">Enviar
+                        Mensaje</button>
+                    <div id="form-feedback" class="form-feedback"></div>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="icon">📍</div>
+                        <p data-i18n="info-loc">Madrid, España — Remoto</p>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon">✉</div>
+                        <p>diego@ejemplo.com</p>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon">☏</div>
+                        <p>+34 000 000 000</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn">LN</a>
+                        <a href="#" aria-label="Behance">BE</a>
+                        <a href="#" aria-label="Dribbble">DR</a>
+                        <a href="#" aria-label="GitHub">GH</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="logo">DSL<span>.</span></div>
+                <p class="microcopy" data-i18n="footer-tag">Diseño que escala. Creatividad que conecta.</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Diego Sánchez León. <span data-i18n="footer-rights">Todos los derechos reservados.</span>
+                </p>
+                <div class="credits">Crafted with ❤️ and AI</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+</body>
+
+</html>
